@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Товар — ECHO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+  <img src="images/logo-echo.png" alt="ECHO" class="logo-img">
+</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li class="cart-icon-wrapper">
+            <a href="cart.html">Корзина <span id="cart-badge" class="cart-badge">0</span></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="product-page-wrapper">
+        <div class="product-gallery">
+          <div class="slider-container" id="product-slider">
+            <div class="slider-wrapper" id="slider-wrapper">
+              <!-- Сюда будут вставляться изображения -->
+            </div>
+            <button class="slider-btn prev" id="slider-prev">&#10094;</button>
+            <button class="slider-btn next" id="slider-next">&#10095;</button>
+            <div class="slider-dots" id="slider-dots"></div>
+          </div>
+        </div>
+
+        <div class="product-info-panel">
+          <span class="brand-tag" id="product-brand">BRAND</span>
+          <h1 id="product-title">Загрузка...</h1>
+          <div class="price" id="product-price">0 ₽</div>
+
+          <div class="selector-group" id="color-group">
+            <label>Выберите цвет:</label>
+            <div class="options-grid" id="color-options"></div>
+          </div>
+
+          <div class="selector-group">
+            <label>Выберите размер:</label>
+            <div class="options-grid" id="size-options"></div>
+          </div>
+
+          <button class="btn-primary" id="add-to-cart-btn" style="margin-top: 32px;">Добавить в корзину</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+<footer class="footer">
+  <div class="container footer-content">
+    <div class="footer-logo">
+      <img src="images/logo-echo.png" alt="ECHO" class="logo-img">
+    </div>
+    <div class="footer-phone">
+      <span>Тел: </span><a href="tel:+79658793506">+7 (965) 879-35-06</a>
+    </div>
+    <div class="footer-copy">
+      © 2026 ECHO. All rights reserved.
+    </div>
+  </div>
+</footer>

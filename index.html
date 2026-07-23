@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ECHO — Live Fashion Platform</title>
+  <meta name="description" content="Ограниченные дропы премиальной одежды, обуви и парфюмерии от сообщества ECHO.">
+  <meta property="og:title" content="ECHO — Live Fashion Platform">
+  <meta property="og:description" content="Ограниченные дропы от мировых брендов.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>E</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+  <img src="images/logo-echo.png" alt="ECHO" class="logo-img">
+</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li class="cart-icon-wrapper">
+            <a href="cart.html">Корзина <span id="cart-badge" class="cart-badge">0</span></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-live-badge">
+          <span class="live-dot"></span>LIVE
+        </div>
+        <h1 class="hero-title">SHUBASHICH</h1>
+        <a href="https://twitch.tv/shubashich" target="_blank" rel="noopener noreferrer" class="hero-twitch">twitch</a>
+      </div>
+    </section>
+
+    <section class="container" style="margin-top: 60px;">
+      <h2 class="section-title">Текущие & Предстоящие Дропы</h2>
+      
+      <div class="drops-grid">
+        <div class="drop-card active">
+          <span class="drop-badge">ACTIVE — До 10.08.2026</span>
+          <div class="drop-info">
+            <h3 class="drop-title">DROP 01 // STREETWEAR LEGENDS</h3>
+            <p class="drop-date">Эксклюзивный доступ к флагманским позициям</p>
+          </div>
+          <a href="catalog.html" class="btn-primary">Открыть Drop</a>
+        </div>
+
+        <div class="drop-card active">
+          <span class="drop-badge">ACTIVE — До 10.08.2026</span>
+          <div class="drop-info">
+            <h3 class="drop-title">DROP 02 // FOOTWEAR & PERFUME</h3>
+            <p class="drop-date">Оригинальные кроссовки и селективная парфюмерия</p>
+          </div>
+          <a href="catalog.html" class="btn-primary">Открыть Drop</a>
+        </div>
+
+        <div class="drop-card disabled">
+          <span class="drop-badge">🔒 Coming Soon</span>
+          <div class="drop-info">
+            <h3 class="drop-title">DROP 03 // SUMMER ESSENTIALS</h3>
+            <p class="drop-date">Закрыт. Голосование комьюнити в процессе</p>
+          </div>
+          <button class="btn-secondary" disabled>Скоро</button>
+        </div>
+
+        <div class="drop-card disabled">
+          <span class="drop-badge">🔒 Coming Soon</span>
+          <div class="drop-info">
+            <h3 class="drop-title">DROP 04 // ARCHIVE ITEMS</h3>
+            <p class="drop-date">Закрыт</p>
+          </div>
+          <button class="btn-secondary" disabled>Скоро</button>
+        </div>
+
+        <div class="drop-card disabled">
+          <span class="drop-badge">🔒 Coming Soon</span>
+          <div class="drop-info">
+            <h3 class="drop-title">DROP 05 // ACCESSORIES SPECIAL</h3>
+            <p class="drop-date">Закрыт</p>
+          </div>
+          <button class="btn-secondary" disabled>Скоро</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+<footer class="footer">
+  <div class="container footer-content">
+    <div class="footer-logo">
+      <img src="images/logo-echo.png" alt="ECHO" class="logo-img">
+    </div>
+    <div class="footer-phone">
+      <span>Тел: </span><a href="tel:+79658793506">+7 (965) 879-35-06</a>
+    </div>
+    <div class="footer-copy">
+      © 2026 ECHO. All rights reserved.
+    </div>
+  </div>
+</footer>

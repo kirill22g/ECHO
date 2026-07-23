@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — ECHO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+  <img src="images/logo-echo.png" alt="ECHO" class="logo-img">
+</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html" class="active">Каталог</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li class="cart-icon-wrapper">
+            <a href="cart.html">Корзина <span id="cart-badge" class="cart-badge">0</span></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <h1 class="section-title">Каталог товаров</h1>
+
+      <div class="catalog-wrapper">
+        <aside class="filters-sidebar">
+          <div class="filter-group">
+            <div class="filter-title">Поиск</div>
+            <input type="text" id="filter-search" placeholder="Название или бренд...">
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-title">Категория</div>
+            <select id="filter-category">
+              <option value="">Все категории</option>
+              <option value="Футболки">Футболки</option>
+              <option value="Лонгсливы">Лонгсливы</option>
+              <option value="Худи">Худи</option>
+              <option value="Штаны">Штаны</option>
+              <option value="Джинсы">Джинсы</option>
+              <option value="Шорты">Шорты</option>
+              <option value="Кроссовки">Кроссовки</option>
+              <option value="Парфюм">Парфюм</option>
+              <option value="Сумки">Сумки</option>
+              <option value="Часы">Часы</option>
+              <option value="Украшения">Украшения</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-title">Пол</div>
+            <select id="filter-gender">
+              <option value="">Все</option>
+              <option value="Мужское">Мужское</option>
+              <option value="Женское">Женское</option>
+              <option value="Унисекс">Унисекс</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-title">Бренд</div>
+            <select id="filter-brand">
+              <option value="">Все бренды</option>
+              <option value="Jordan">Jordan</option>
+              <option value="BAPE">BAPE</option>
+              <option value="New Era">New Era</option>
+              <option value="Burberry">Burberry</option>
+              <option value="Zara">Zara</option>
+              <option value="Dickies">Dickies</option>
+              <option value="Off-White">Off-White</option>
+              <option value="Gucci">Gucci</option>
+              <option value="New Balance">New Balance</option>
+              <option value="Puma">Puma</option>
+              <option value="Versace">Versace</option>
+            </select>
+          </div>
+        </aside>
+
+        <section class="products-grid" id="catalog-grid">
+          </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+<footer class="footer">
+  <div class="container footer-content">
+    <div class="footer-logo">
+      <img src="images/logo-echo.png" alt="ECHO" class="logo-img">
+    </div>
+    <div class="footer-phone">
+      <span>Тел: </span><a href="tel:+79658793506">+7 (965) 879-35-06</a>
+    </div>
+    <div class="footer-copy">
+      © 2026 ECHO. All rights reserved.
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Корзина — ECHO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+  <img src="images/logo-echo.png" alt="ECHO" class="logo-img">
+</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li class="cart-icon-wrapper">
+            <a href="cart.html" class="active">Корзина <span id="cart-badge" class="cart-badge">0</span></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <h1 class="section-title">Корзина</h1>
+
+      <div id="cart-items" class="cart-items-list">
+        </div>
+
+      <div class="cart-summary">
+        <div class="summary-row total">
+          <span>Итого:</span>
+          <span id="cart-total">0 ₽</span>
+        </div>
+        <button class="btn-primary" id="checkout-btn" style="margin-top: 20px; width: 100%;">Оформить заказ</button>
+      </div>
+    </div>
+  </main>
+
+  <div class="modal" id="checkout-modal">
+    <div class="modal-content">
+      <h2>Выберите способ связи</h2>
+      <p style="color: var(--text-muted); margin-top: 8px;">Заказ будет автоматически сформирован в виде сообщения</p>
+      
+      <div class="messenger-btns">
+        <button class="btn-tg" onclick="sendOrder('telegram')">Telegram (@lkcspor4774)</button>
+        <button class="btn-max" onclick="sendOrder('max')">MAX Platform</button>
+        <button class="btn-secondary" onclick="closeModal()" style="margin-top: 12px;">Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+<footer class="footer">
+  <div class="container footer-content">
+    <div class="footer-logo">
+      <img src="images/logo-echo.png" alt="ECHO" class="logo-img">
+    </div>
+    <div class="footer-phone">
+      <span>Тел: </span><a href="tel:+79658793506">+7 (965) 879-35-06</a>
+    </div>
+    <div class="footer-copy">
+      © 2026 ECHO. All rights reserved.
+    </div>
+  </div>
+</footer>
