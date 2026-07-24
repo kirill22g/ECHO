@@ -380,7 +380,7 @@ function initCartPage() {
     const encoded = encodeURIComponent(text);
 
     if (platform === 'telegram') {
-      window.open(`https://t.me/lkcspor4774?text=${encoded}`, '_blank');
+      window.open(`https://t.me/zakazonline12?text=${encoded}`, '_blank');
     } else if (platform === 'max') {
       window.open(`https://max.ru/u/f9LHodD0cOLMxpCIGCv_CK6TE8P1ViqG8c9FyyFg-lXuAgVlczqTOVm-am8`, '_blank');
     }
