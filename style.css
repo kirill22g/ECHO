@@ -139,6 +139,8 @@ button {
   max-width: 1300px;
   margin: 0 auto;
   padding: 0 24px;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 /* Section Titles */
@@ -680,30 +682,6 @@ button {
   text-align: center;
 }
 
-.messenger-btns {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  margin-top: 24px;
-}
-
-.btn-tg {
-  background: #24A1DE;
-  color: #fff;
-  padding: 14px;
-  font-weight: 700;
-  text-transform: uppercase;
-}
-
-.btn-max {
-  background: #333;
-  color: #fff;
-  padding: 14px;
-  font-weight: 700;
-  text-transform: uppercase;
-  border: 1px solid var(--border-color);
-}
-
 /* About & FAQ Text Pages */
 .text-block {
   max-width: 800px;
@@ -735,10 +713,16 @@ button {
 @media (max-width: 768px) {
   .header {
     position: absolute;
+    width: 100%;
+    left: 0;
+    box-sizing: border-box;
   }
 
   .main-content {
     margin-top: 140px;
+    width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
   }
 
   .nav-container {
@@ -759,7 +743,7 @@ button {
   }
 
   .catalog-wrapper {
-    grid-template-columns: 1fr;
+    display: block;
     width: 100%;
     overflow-x: hidden;
   }
@@ -768,7 +752,21 @@ button {
     position: static;
     z-index: 100;
     margin-bottom: 24px;
-    width: 100%;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    display: block !important;
+    padding: 16px !important;
+  }
+
+  .filter-group {
+    width: 100% !important;
+    box-sizing: border-box;
+  }
+
+  .filter-group input,
+  .filter-group select {
+    width: 100% !important;
     box-sizing: border-box;
   }
 
@@ -806,22 +804,6 @@ button {
     gap: 16px;
     font-size: 14px;
     align-items: flex-start;
-  }
-  
-  .cart-item h4 {
-    font-size: 14px;
-    margin-bottom: 4px;
-  }
-
-  .cart-item div:last-of-type {
-    grid-column: 2;
-    margin-top: 8px;
-  }
-  
-  .cart-item button {
-    position: absolute;
-    top: 16px;
-    right: 16px;
   }
 }
 
