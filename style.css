@@ -808,6 +808,10 @@ button {
 }
 
 @media (max-width: 480px) {
+  .container {
+    padding: 0 12px;
+  }
+
   .main-content {
     margin-top: 160px;
   }
@@ -829,6 +833,10 @@ button {
     grid-template-columns: 1fr 1fr;
     gap: 8px;
   }
+
+  .product-details {
+    padding: 12px;
+  }
   
   .section-title {
     font-size: 24px;
@@ -836,6 +844,16 @@ button {
   
   .hero-title {
     font-size: 36px;
+  }
+}
+
+@media (max-width: 380px) {
+  .products-grid {
+    gap: 6px;
+  }
+  
+  .container {
+    padding: 0 8px;
   }
 }
 
