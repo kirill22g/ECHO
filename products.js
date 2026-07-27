@@ -104,7 +104,7 @@ const PRODUCTS = [
     brand: "Auldey",
     category: "Футболки",
     gender: "Унисекс",
-    images: ["images/products/product6.jpg", "images/products/product6.2.jpg", "images/products/product6.3.jpg", "images/products/product6.4.jpg", "images/products/product.6.5.jpg"],
+    images: ["images/products/product6.jpg", "images/products/product6.2.jpg", "images/products/product6.3.jpg", "images/products/product6.4.jpg"],
     variants: [
       { color: "Черная футболка / Стразы / Серые шорты (Вариант 1)", size: "M", price: 3400 },
       { color: "Черная футболка / Стразы / Серые шорты (Вариант 1)", size: "L", price: 3500 },
@@ -142,7 +142,7 @@ const PRODUCTS = [
     brand: "Armor Hero",
     category: "Штаны",
     gender: "Унисекс",
-    images: ["images/products/product8.jpg", "images/products/product8.2.jpg", "images/products/product8.3.jpg", "images/products/product8.4.jpg"],
+    images: ["images/products/product8.jpg", "images/products/product8.2.jpg", "images/products/product8.3.jpg"],
     variants: [
       { color: "Белый", size: "M", price: 1400 },
       { color: "Белый", size: "L", price: 1600 },
@@ -273,7 +273,7 @@ const PRODUCTS = [
     brand: "Gucci",
     category: "Худи",
     gender: "Унисекс",
-    images: ["images/products/product17.jpg", "images/products/product17.2.jpg"],
+    images: ["images/products/product17.jpg", "images/products/product17.2.jpg", "images/products/product17.3.jpg"],
     variants: [
       { color: "Молочный", size: "S", price: 46400 },
       { color: "Молочный", size: "M", price: 59100 },
@@ -342,7 +342,7 @@ const PRODUCTS = [
     brand: "Puma",
     category: "Кроссовки",
     gender: "Унисекс",
-    images: ["images/products/product21.jpg", "images/products/product21.2.jpg", "images/products/product21.3.jpg", "images/products/product21.4.jpg", "images/products/product21.5.jpg", "images/products/product21.6.jpg", "images/products/product21.7.jpg", "images/products/product21.8.jpg", "images/products/product21.9.jpg", "images/products/product21.10.jpg"],
+    images: ["images/products/product21.jpg", "images/products/product21.2.jpg", "images/products/product21.3.jpg", "images/products/product21.4.jpg", "images/products/product21.5.jpg", "images/products/product21.6.jpg", "images/products/product21.7.jpg", "images/products/product21.8.jpg", "images/products/product21.9.jpg"],
     variants: [
       { color: "Черный", size: "36", price: 10400 },
       { color: "Черный", size: "37", price: 11000 },
@@ -409,7 +409,7 @@ const PRODUCTS = [
     brand: "Vivienne Westwood",
     category: "Сумки",
     gender: "Женское",
-    images: ["images/products/product25.jpg", "images/products/product25.2.jpg", "images/products/product25.3.jpg"],
+    images: ["images/products/product25.jpg", "images/products/product25.2.jpg"],
     variants: [
       { color: "Черный", size: "One Size", price: 35800 }
     ]
@@ -420,7 +420,7 @@ const PRODUCTS = [
     brand: "Armani Exchange",
     category: "Сумки",
     gender: "Мужское",
-    images: ["images/products/product26.jpg", "images/products/product26.2.jpg", "images/products/product26.3.jpg", "images/products/product26.4.jpg", "images/products/product26.5.jpg"],
+    images: ["images/products/product26.jpg", "images/products/product26.2.jpg", "images/products/product26.3.jpg"],
     variants: [
       { color: "Черный", size: "One Size", price: 15900 }
     ]

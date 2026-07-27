@@ -161,16 +161,29 @@ function initProductPage() {
   const nextBtn = document.getElementById('slider-next');
   
   let currentSlide = 0;
-  const images = product.images;
+  // Фильтруем пустые значения и дубликаты, если они есть
+  const images = (product.images || []).filter(img => img && img.trim() !== "");
 
   function initSlider() {
     sliderWrapper.innerHTML = '';
     sliderDots.innerHTML = '';
     
+    if (images.length === 0) {
+      // Если фото нет совсем, показываем одну заглушку
+      const slide = document.createElement('div');
+      slide.className = 'slider-slide';
+      slide.innerHTML = `<img src="https://via.placeholder.com/600x600/141414/8E8E93?text=ECHO+PRODUCT" alt="${product.name}">`;
+      sliderWrapper.appendChild(slide);
+      if (prevBtn) prevBtn.style.display = 'none';
+      if (nextBtn) nextBtn.style.display = 'none';
+      if (sliderDots) sliderDots.style.display = 'none';
+      return;
+    }
+
     images.forEach((img, idx) => {
       const slide = document.createElement('div');
       slide.className = 'slider-slide';
-      slide.innerHTML = `<img src="${img}" alt="${product.name}" onerror="this.onerror=null; this.src='https://via.placeholder.com/600x600/141414/8E8E93?text=ECHO+PRODUCT';">`;
+      slide.innerHTML = `<img src="${img}" alt="${product.name}">`;
       sliderWrapper.appendChild(slide);
       
       const dot = document.createElement('div');
@@ -180,9 +193,13 @@ function initProductPage() {
     });
 
     if (images.length <= 1) {
-      prevBtn.style.display = 'flex';
-      nextBtn.style.display = 'flex';
-      sliderDots.style.display = 'flex';
+      if (prevBtn) prevBtn.style.display = 'none';
+      if (nextBtn) nextBtn.style.display = 'none';
+      if (sliderDots) sliderDots.style.display = 'none';
+    } else {
+      if (prevBtn) prevBtn.style.display = 'flex';
+      if (nextBtn) nextBtn.style.display = 'flex';
+      if (sliderDots) sliderDots.style.display = 'flex';
     }
   }
 
