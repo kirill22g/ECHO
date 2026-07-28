@@ -111,6 +111,7 @@ function initCatalog() {
       if (index === 14) {
         const drop2 = document.createElement('div');
         drop2.className = 'drop-separator';
+        drop2.id = 'drop-2-anchor';
         drop2.innerHTML = '<h2>Drop 2</h2>';
         grid.appendChild(drop2);
       }
@@ -138,6 +139,18 @@ function initCatalog() {
   });
 
   render();
+
+  // Scroll to drop if specified in URL
+  const params = new URLSearchParams(window.location.search);
+  const drop = params.get('drop');
+  if (drop === '2') {
+    setTimeout(() => {
+      const drop2Element = document.getElementById('drop-2-anchor');
+      if (drop2Element) {
+        drop2Element.scrollIntoView({ behavior: 'smooth' });
+      }
+    }, 100);
+  }
 }
 
 /* Product Detail Page Renderer */
