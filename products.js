@@ -61,9 +61,9 @@ const PRODUCTS = [
   },
   {
     id: 4,
-    name: "Jordan Brand AS WJ jRSY",
+    name: "Штаны широкие Armor Hero Oversized",
     brand: "Jordan",
-    category: "Футболки",
+    category: "Штаны",
     gender: "Унисекс",
     images: ["images/products/product4.jpg", "images/products/product4.2.jpg", "images/products/product4.3.jpg", "images/products/product4.4.jpg", "images/products/product4.5.jpg", "images/products/product4.6.jpg"],
     variants: [
@@ -79,7 +79,7 @@ const PRODUCTS = [
   },
   {
     id: 5,
-    name: "Лонгслив Burberry FW22",
+    name: "Jordan Brand AS WJ jRSY",
     brand: "Burberry",
     category: "Лонгсливы",
     gender: "Унисекс",
@@ -100,9 +100,9 @@ const PRODUCTS = [
   },
   {
     id: 6,
-    name: "Auldey Комплект Шорты + Футболка",
+    name: "Лонгслив Burberry FW22",
     brand: "Auldey",
-    category: "Футболки",
+    category: "Лонгсливы",
     gender: "Унисекс",
     images: ["images/products/product6.jpg", "images/products/product6.2.jpg", "images/products/product6.3.jpg", "images/products/product6.4.jpg"],
     variants: [
@@ -125,9 +125,9 @@ const PRODUCTS = [
   },
   {
     id: 7,
-    name: "Шорты USPA Assn",
+    name: "Auldey Комплект Шорты + Футболка",
     brand: "USPA",
-    category: "Шорты",
+    category: "Комплекты",
     gender: "Мужское",
     images: ["images/products/product7.jpg", "images/products/product7.2.jpg", "images/products/product7.3.jpg", "images/products/product7.4.jpg", "images/products/product7.5.jpg", "images/products/product7.6.jpg"],
     variants: [
@@ -138,9 +138,9 @@ const PRODUCTS = [
   },
   {
     id: 8,
-    name: "Штаны широкие Armor Hero Oversized",
+    name: "Шорты USPA Assn",
     brand: "Armor Hero",
-    category: "Штаны",
+    category: "Шорты",
     gender: "Унисекс",
     images: ["images/products/product8.jpg", "images/products/product8.2.jpg", "images/products/product8.3.jpg"],
     variants: [
